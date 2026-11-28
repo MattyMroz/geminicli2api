@@ -6,7 +6,7 @@ Uniwersalny proxy API do Google Gemini z multi-account OAuth + CLI Translator.
 
 ## Wymagania
 
-- **Python 3.11+**
+- **Python 3.15+**
 - **[uv](https://docs.astral.sh/uv/)** — menedżer pakietów
 
 ```bash

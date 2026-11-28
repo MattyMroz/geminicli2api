@@ -5,7 +5,7 @@ Proxy API do Google Gemini (endpointy zgodne z OpenAI i natywne Gemini, rotacja 
 ## Komendy
 
 ```bash
-uv sync                          # zależności (Python 3.11+)
+uv sync                          # zależności (Python 3.15+)
 uv run start.py                  # serwer proxy, domyślnie http://127.0.0.1:8888
 uv run start.py -a               # dodanie konta Google (OAuth) do accounts/
 uv run start.py -t               # translator: pliki z workspace/input do workspace/output i output_txt
