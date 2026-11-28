@@ -82,7 +82,7 @@ async def openai_chat_completions(
                                 openai_chunk = gemini_stream_chunk_to_openai(gemini_chunk, request.model, response_id)
                                 yield f"data: {json.dumps(openai_chunk)}\n\n"
                                 await asyncio.sleep(0)
-                            except (json.JSONDecodeError, KeyError, UnicodeDecodeError):
+                            except json.JSONDecodeError, KeyError, UnicodeDecodeError:
                                 continue
 
                     yield "data: [DONE]\n\n"
@@ -137,7 +137,7 @@ async def openai_chat_completions(
                             status_code=response.status_code,
                             media_type="application/json",
                         )
-                except (json.JSONDecodeError, UnicodeDecodeError):
+                except json.JSONDecodeError, UnicodeDecodeError:
                     pass
                 return Response(
                     content=json.dumps(

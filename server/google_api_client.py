@@ -386,7 +386,7 @@ def _handle_non_streaming_response(resp, rid: str = "") -> Response:
                 return Response(
                     content=json.dumps(error_response), status_code=resp.status_code, media_type="application/json"
                 )
-        except (json.JSONDecodeError, KeyError):
+        except json.JSONDecodeError, KeyError:
             pass
 
         return Response(content=resp.content, status_code=resp.status_code, media_type=resp.headers.get("Content-Type"))

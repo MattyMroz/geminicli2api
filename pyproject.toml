@@ -2,7 +2,7 @@
 name = "geminicli2api"
 version = "2.0.0"
 description = "Universal Gemini API proxy (multi-account OAuth) + Gemini Translator CLI"
-requires-python = ">=3.11"
+requires-python = ">=3.15"
 license = { text = "MIT" }
 dependencies = [
     # --- Server ---
@@ -35,7 +35,7 @@ testpaths = ["tests"]
 
 [tool.ruff]
 line-length = 120
-target-version = "py311"
+target-version = "py315"
 extend-exclude = [".hooks"]
 
 [tool.ruff.lint]
